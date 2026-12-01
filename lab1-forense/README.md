@@ -17,6 +17,20 @@
 
 ---
 
+## Evidências da realização prática
+
+### Perfil e atividade no TryHackMe
+
+- Utilizador: interpend26
+- Perfil: https://tryhackme.com/p/interpend26
+- Laboratório: https://tryhackme.com/room/linuxserverforensics
+- Tarefas obrigatórias concluídas: 5/5 (100%)
+- Progresso global da sala: 56%
+
+O âmbito da avaliação corresponde às cinco primeiras
+tarefas do laboratório Linux Server Forensics.
+
+
 ## 1. Resumo da investigação
 
 O presente laboratório teve como objetivo investigar um incidente de segurança no servidor Linux da empresa fictícia ACME Web Design.
